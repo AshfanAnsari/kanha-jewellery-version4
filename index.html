@@ -82,7 +82,7 @@ header{display:none!important}
 </style>
 </head>
   <body class="bg-[#FFFFFF] text-[#141414] antialiased selection:bg-[#141414] selection:text-[#F7F5F2]">
-    <nav id="paras-orra-nav" aria-label="Main"><div class="on-top"><button class="on-burger" aria-label="Menu" onclick="document.getElementById('categories').scrollIntoView({behavior:'smooth'})"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><a class="on-brand" href="#">KANHA</a><form class="on-search" onsubmit="event.preventDefault();document.getElementById('collection').scrollIntoView({behavior:'smooth'})"><input type="search" placeholder="Search harams, chokers, bangles" aria-label="Search jewellery"><button type="submit" aria-label="Search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></form><div class="on-icons"><a href="#concierge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span class="on-stores">STORES</span></a><a class="on-account" href="#concierge" aria-label="Account"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.6 4.5-5.4 8-5.4s6.5 1.8 8 5.4"/></svg></a><a href="#collection" aria-label="Wishlist"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6A4.6 4.6 0 0 1 12 6.7a4.6 4.6 0 0 1 8.5 2.9c0 3.7-3.5 6.9-8.5 10.9z"/></svg></a><a href="#collection" aria-label="Bag"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg></a></div></div><div class="on-row2"><a href="#bridal">Bridal Sets<span class="chev">&#8964;</span></a><a href="#categories">Necklaces &amp; Harams<span class="chev">&#8964;</span></a><a href="#categories">Earrings &amp; Jhumkas<span class="chev">&#8964;</span></a><a href="#categories">Bangles<span class="chev">&#8964;</span></a><a href="#categories">Vaddanam<span class="chev">&#8964;</span></a><a href="#categories">Mangalsutra<span class="chev">&#8964;</span></a><a href="#concierge">Visit Store</a></div></nav><div id="root"></div>
+    <nav id="paras-orra-nav" aria-label="Main"><div class="on-top"><button class="on-burger" id="kanha-burger" aria-label="Menu" aria-expanded="false" aria-controls="kanha-v8-sidebar"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><a class="on-brand" href="#">KANHA</a><form class="on-search" onsubmit="event.preventDefault();document.getElementById('collection').scrollIntoView({behavior:'smooth'})"><input type="search" placeholder="Search harams, chokers, bangles" aria-label="Search jewellery"><button type="submit" aria-label="Search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></form><div class="on-icons"><a href="#concierge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span class="on-stores">STORES</span></a><a class="on-account" href="#concierge" aria-label="Account"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.6 4.5-5.4 8-5.4s6.5 1.8 8 5.4"/></svg></a><a href="#collection" aria-label="Wishlist"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6A4.6 4.6 0 0 1 12 6.7a4.6 4.6 0 0 1 8.5 2.9c0 3.7-3.5 6.9-8.5 10.9z"/></svg></a><a href="#collection" aria-label="Bag"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg></a></div></div><div class="on-row2"><a href="#bridal">Bridal Sets<span class="chev">&#8964;</span></a><a href="#categories">Necklaces &amp; Harams<span class="chev">&#8964;</span></a><a href="#categories">Earrings &amp; Jhumkas<span class="chev">&#8964;</span></a><a href="#categories">Bangles<span class="chev">&#8964;</span></a><a href="#categories">Vaddanam<span class="chev">&#8964;</span></a><a href="#categories">Mangalsutra<span class="chev">&#8964;</span></a><a href="#concierge">Visit Store</a></div></nav><div id="root"></div>
   <script>
 (function(){
 var titles=["Temple Harams","Jadau Chokers","Kemp Bangles","Vaddanams","Jhumkas"];
@@ -210,6 +210,66 @@ function build(){
  return true;
 }
 var n=0,iv=setInterval(function(){if(build()||++n>80)clearInterval(iv)},250);
+})();
+</script>
+
+<style>/* V8-SIDEBAR-KANHA-2026-12-31: Paras V8 agy sidebar, exact size+motion, Kanha content */
+#kanha-float{z-index:997!important}
+#kanha-v8-sidebar{position:fixed;left:0;right:0;bottom:0;width:100%;background:#fff;z-index:998;overflow-y:auto;display:none;font-family:'Plus Jakarta Sans',sans-serif}
+#kanha-v8-sidebar.open{display:block;animation:kanha-side-in .46s cubic-bezier(.22,1,.36,1);will-change:transform}
+#kanha-v8-sidebar.closing{animation:none;transform:translateX(-104%);transition:transform .46s cubic-bezier(.22,1,.36,1)}
+@keyframes kanha-side-in{from{transform:translateX(-104%)}to{transform:translateX(0)}}
+#kanha-v8-sidebar ul{list-style:none;margin:0;padding:6px 24px 0}
+#kanha-v8-sidebar li{border-bottom:1px solid #E8E4DE;animation:kanha-item-in .42s cubic-bezier(.22,1,.36,1) both}
+#kanha-v8-sidebar li:nth-child(1){animation-delay:.08s}#kanha-v8-sidebar li:nth-child(2){animation-delay:.12s}
+#kanha-v8-sidebar li:nth-child(3){animation-delay:.16s}#kanha-v8-sidebar li:nth-child(4){animation-delay:.2s}
+#kanha-v8-sidebar li:nth-child(5){animation-delay:.24s}#kanha-v8-sidebar li:nth-child(n+6){animation-delay:.28s}
+@keyframes kanha-item-in{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:translateX(0)}}
+#kanha-v8-sidebar .main{width:100%;display:flex;justify-content:space-between;align-items:center;background:none;border:0;padding:26px 2px;cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:27px;font-weight:500;color:#141414;text-align:left}
+#kanha-v8-sidebar .main span{font-size:18px;color:#8a857e;font-family:'Plus Jakarta Sans',sans-serif;transition:transform .3s}
+#kanha-v8-sidebar li.expanded .main span{transform:rotate(90deg)}
+#kanha-v8-sidebar .sub{display:none;padding:0 2px 22px}
+#kanha-v8-sidebar li.expanded .sub{display:block}
+#kanha-v8-sidebar .sub a{display:block;padding:9px 0;color:#4A1020;text-decoration:none;font-size:15px}
+#kanha-v8-sidebar .foot{border-top:1px solid #DDD8D0;margin-top:26px;padding:22px 24px 34px;display:flex;flex-direction:column;gap:20px}
+#kanha-v8-sidebar .foot a{color:#141414;text-decoration:none;font-size:16px;display:flex;align-items:center;gap:14px}
+#kanha-v8-sidebar .foot svg{flex-shrink:0;color:#333}
+@media(min-width:768px){#kanha-v8-sidebar{display:none!important}}
+@media(prefers-reduced-motion:reduce){#kanha-v8-sidebar,#kanha-v8-sidebar li{animation:none!important;transition:none!important}}
+</style>
+<div id="kanha-v8-sidebar" role="dialog" aria-label="Menu">
+<ul>
+<li><button class="main">Bridal Sets<span>&rsaquo;</span></button><div class="sub"><a href="#bridal">View Bridal Sets</a><a href="#collection">Explore Collection</a></div></li>
+<li><button class="main">Necklaces &amp; Harams<span>&rsaquo;</span></button><div class="sub"><a href="#categories">View Categories</a><a href="#collection">Explore Collection</a></div></li>
+<li><button class="main">Earrings &amp; Jhumkas<span>&rsaquo;</span></button><div class="sub"><a href="#categories">View Categories</a><a href="#collection">Explore Collection</a></div></li>
+<li><button class="main">Bangles<span>&rsaquo;</span></button><div class="sub"><a href="#categories">View Categories</a><a href="#collection">Explore Collection</a></div></li>
+<li><button class="main">Silver<span>&rsaquo;</span></button><div class="sub"><a href="#categories">View Categories</a><a href="#collection">Explore Collection</a></div></li>
+<li><button class="main">Mangalsutra<span>&rsaquo;</span></button><div class="sub"><a href="#categories">View Categories</a><a href="#collection">Explore Collection</a></div></li>
+<li><button class="main">Explore All Creations<span>&rsaquo;</span></button><div class="sub"><a href="#collection">Explore Collection</a></div></li>
+<li><button class="main">All Categories<span>&rsaquo;</span></button><div class="sub"><a href="#categories">View All Categories</a></div></li>
+</ul>
+<div class="foot">
+<a href="#collection" data-close><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search</a>
+<a href="https://wa.me/918302067036?text=Hello%20Kanha%20Jewellery%20House%2C%20I%20have%20a%20question%20about%20your%20gold%20and%20silver%20jewellery." target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>WhatsApp Concierge</a>
+<a href="#concierge" data-close><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Shri Dungargarh Showroom</a>
+<a href="https://instagram.com/kanhajewelleryhouse" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor"/></svg>@kanhajewelleryhouse</a>
+</div>
+</div>
+<script>
+(function(){
+var btn=document.getElementById('kanha-burger'),panel=document.getElementById('kanha-v8-sidebar'),nav=document.getElementById('paras-orra-nav');
+if(!btn||!panel)return;
+var burgerSVG=btn.innerHTML,open=false,closing=false;
+function setTop(){panel.style.top=(nav?nav.offsetHeight:56)+'px'}
+function show(){setTop();panel.classList.remove('closing');panel.classList.add('open');open=true;btn.setAttribute('aria-expanded','true');btn.setAttribute('aria-label','Close menu');btn.innerHTML='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 5l14 14M19 5L5 19"/></svg>';document.body.style.overflow='hidden'}
+function hide(instant){if(!open)return;open=false;btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Menu');btn.innerHTML=burgerSVG;document.body.style.overflow='';
+ if(instant){panel.classList.remove('open','closing');return}
+ closing=true;panel.classList.add('closing');setTimeout(function(){panel.classList.remove('open','closing');closing=false},470)}
+btn.addEventListener('click',function(){if(closing)return;open?hide():show()});
+panel.querySelectorAll('.main').forEach(function(m){m.addEventListener('click',function(){var li=m.parentElement,was=li.classList.contains('expanded');panel.querySelectorAll('li.expanded').forEach(function(x){x.classList.remove('expanded')});if(!was)li.classList.add('expanded')})});
+panel.querySelectorAll('a[data-close],.sub a').forEach(function(a){a.addEventListener('click',function(){hide(true)})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')hide()});
+window.addEventListener('resize',function(){if(window.innerWidth>767)hide(true);else if(open)setTop()});
 })();
 </script>
 </body>
